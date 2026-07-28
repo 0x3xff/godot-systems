@@ -1,2 +1,0 @@
-﻿40143
-/nix/store/fmxz22ls7n4k67qy5c6878yfkgfs4aqc-godot-mono-4.6.3-stable/libexec/.godot.linuxbsd.editor.x86_64.mono-wrapped
