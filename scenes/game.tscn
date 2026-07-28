@@ -1,8 +1,0 @@
-[gd_scene format=3 uid="uid://be4vuhbakjcq7"]
-
-[ext_resource type="Script" uid="uid://fmp00df4y1rt" path="res://scripts/Testing.cs" id="1_uwrxv"]
-
-[node name="game" type="Node2D" unique_id=1801149264]
-
-[node name="Node" type="Node" parent="." unique_id=1465214503]
-script = ExtResource("1_uwrxv")
