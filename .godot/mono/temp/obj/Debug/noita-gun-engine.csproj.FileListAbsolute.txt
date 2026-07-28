@@ -1,0 +1,17 @@
+/home/user/Documents/godot-projects/noita-gun-engine/.godot/mono/temp/obj/Debug/noita-gun-engine.csproj.AssemblyReference.cache
+/home/user/Documents/godot-projects/noita-gun-engine/.godot/mono/temp/obj/Debug/noita-gun-engine.GeneratedMSBuildEditorConfig.editorconfig
+/home/user/Documents/godot-projects/noita-gun-engine/.godot/mono/temp/obj/Debug/noita-gun-engine.AssemblyInfoInputs.cache
+/home/user/Documents/godot-projects/noita-gun-engine/.godot/mono/temp/obj/Debug/noita-gun-engine.AssemblyInfo.cs
+/home/user/Documents/godot-projects/noita-gun-engine/.godot/mono/temp/obj/Debug/noita-gun-engine.csproj.CoreCompileInputs.cache
+/home/user/Documents/godot-projects/noita-gun-engine/.godot/mono/temp/bin/Debug/noita-gun-engine.deps.json
+/home/user/Documents/godot-projects/noita-gun-engine/.godot/mono/temp/bin/Debug/noita-gun-engine.runtimeconfig.json
+/home/user/Documents/godot-projects/noita-gun-engine/.godot/mono/temp/bin/Debug/noita-gun-engine.dll
+/home/user/Documents/godot-projects/noita-gun-engine/.godot/mono/temp/bin/Debug/noita-gun-engine.pdb
+/home/user/Documents/godot-projects/noita-gun-engine/.godot/mono/temp/bin/Debug/GodotSharp.dll
+/home/user/Documents/godot-projects/noita-gun-engine/.godot/mono/temp/bin/Debug/GodotSharpEditor.dll
+/home/user/Documents/godot-projects/noita-gun-engine/.godot/mono/temp/obj/Debug/noita-gun-engine.csproj.CopyComplete
+/home/user/Documents/godot-projects/noita-gun-engine/.godot/mono/temp/obj/Debug/noita-gun-engine.dll
+/home/user/Documents/godot-projects/noita-gun-engine/.godot/mono/temp/obj/Debug/refint/noita-gun-engine.dll
+/home/user/Documents/godot-projects/noita-gun-engine/.godot/mono/temp/obj/Debug/noita-gun-engine.pdb
+/home/user/Documents/godot-projects/noita-gun-engine/.godot/mono/temp/obj/Debug/noita-gun-engine.genruntimeconfig.cache
+/home/user/Documents/godot-projects/noita-gun-engine/.godot/mono/temp/obj/Debug/ref/noita-gun-engine.dll
