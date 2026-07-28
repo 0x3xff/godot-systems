@@ -1,0 +1,6 @@
+*.uid
+*.import
+.godot
+.editorconfig
+*.csproj
+*.sln
